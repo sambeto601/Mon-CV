@@ -1,0 +1,6 @@
+  1) create database eleve;
+4)Ajouter une eleve
+Alter table ELEVE ADD date_naissance DATE;
+ rempliier de table eleve 
+updete ELEVE SET date_niassance ="2000-01-01" WHERE ID=1;
+
